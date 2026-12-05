@@ -1,0 +1,27 @@
+{
+  "mosqueName": "Thaqwa Jummah Masjid",
+  "hijriAdjustment": 0,
+  "hijriDayChangesAtMaghrib": true,
+  "hour12": false,
+  "iqamahGapMinutes": { "fajr": 25, "dhuhr": 10, "asr": 10, "maghrib": 10, "isha": 10 },
+  "jumuahIqamahGapMinutes": 40,
+
+  "ramadan": {
+    "mode": "auto",
+    "iqamahGapMinutes": { "fajr": 15, "maghrib": 20 },
+    "ishaIqamahTime": "8:00 PM",
+    "tarawihEnabled": true,
+    "tarawihTime": "8:15 PM"
+  },
+
+  "eid": {
+    "mode": "auto",    
+    "name": "Eid Prayer",
+    "times": [
+      { "label": "Ladies", "time": "6:30 AM" },
+      { "label": "Gents",  "time": "7:00 AM" }
+    ]
+  },
+  
+  "names": { "fajr": "Fajr", "sunrise": "Sunrise", "dhuhr": "Luhr", "asr": "Asr", "maghrib": "Maghrib", "isha": "Isha", "jumuah": "Jumu'ah", "tarawih": "Tarawih Prayer" }
+}
