@@ -3,7 +3,7 @@
   "hijriAdjustment": 0,
   "hijriDayChangesAtMaghrib": true,
   "hour12": false,
-  "iqamahGapMinutes": { "fajr": 25, "dhuhr": 10, "asr": 10, "maghrib": 10, "isha": 10 },
+  "iqamahGapMinutes": { "fajr": 25, "dhuhr": 12, "asr": 12, "maghrib": 10, "isha": 12 },
   "jumuahIqamahGapMinutes": 40,
 
   "ramadan": {
